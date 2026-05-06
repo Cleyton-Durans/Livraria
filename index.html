@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html >
+	<head>
+		<meta charset="UTF-8"/>
+		<title> Loja </title>
+		<link rel="shortcut icon" type="./img/icone/ic.png" href="./img/icone/ic.png"/>
+		<link href="./css/estilos.css" rel="stylesheet" type="text/css"/>
+		<link href="./css/estilos_index.css" rel="stylesheet" type="text/css"/>
+		<script type="text/javascript">
+			// inicializa as variáveis de controle do cookie
+			Value = "";
+			Start = document.cookie.indexOf("");
+			End = document.cookie.indexOf("end");
+			Char = document.cookie.substring(Start,End);
+
+			// Cria o objeto Date
+			Now = new Date();
+
+			/* Se a variável Char estiver vazia, significa que é o primeiro acesso do usuário e solicita a digitação do nome.
+			Caso contrário, associa a variável Char o valor do cookie resgatado na linha 14. */
+			if(Char==""){
+			Value = prompt("Digite seu nome:","");
+			}else{
+			Value = Char;
+			}
+
+			// Enquanto a variável Value não for inicializada, solicita o nome do usuário
+			while(Value==null||Value==""){
+			Value = prompt("Digite seu nome:","");
+			}
+
+			// Determina o prazo de validade do cookie
+			Now.setTime(Now.getTime()+(365*24*60*60*1000));
+
+			// Define o fuso que será respeitado no controle do prazo do cookie
+			document.cookie = ""+Value+"end "+Now+";expires="+Now.toGMTString();+"";
+
+			// Exibe na tela a saudação ao usuário
+			document.write("Bem vindo ao site "+Value+"!");
+			
+			  /* ------------------------------------------------ */
+			function slide1(){
+			document.getElementById('slide').src="js/jquery/a5.jpg";
+			setTimeout("slide2()", 4000)
+			}
+		 
+			function slide2(){
+			document.getElementById('slide').src="js/jquery/a6.jpg";
+			setTimeout("slide3()", 4000)
+			}
+		 
+			function slide3(){
+			document.getElementById('slide').src="js/jquery/a2.jpg";
+			setTimeout("slide4()", 4000)
+			}
+			
+			function slide4(){
+			document.getElementById('slide').src="js/jquery/a3.jpg";
+			setTimeout("slide5()",4000)
+			}
+			
+			function slide5(){
+			document.getElementById('slide').src="js/jquery/a7.jpg";
+			setTimeout("slide1()",4000)
+			};
+		</script>
+	</head>
+
+<body onload="slide1()"> 
+
+	<div id="geral">
+	
+		<div id="cabecalho">
+		
+			<nav id="menu">
+			<ul>
+				<li><a href="index.html" class="link"> Home </a></li>	
+				<li><a href="" class="link"> Categorias </a> 
+					<ul>
+					<li> <a href="pag1.html" class="link"> Bíblias </a> </li>
+					<li> <a href="pag2.html" class="link"> Bíblia Da Criança </a> </li>
+					<li> <a href="pag3.html" class="link"> Teologia </a> </li>
+					<li> <a href="pag4.html" class="link"> Livros </a> </li>
+					<li> <a href="pag5.html" class="link"> Especiais </a> </li>
+					</ul>
+				</li>	
+				<li><a href="formulario.html" class="link"> Sobre nos </a> </li>	
+				<li><a href="" class="link"> Cadastro </a> </li>
+			</ul>
+			</nav>
+			 
+			 <div id="banner"> 
+			 <a href="index.html"> 
+			 <img src="img/icone/banner2.png" id="banner" title="Book" width="500px" height="135px"/> </a>
+			 </div>
+			 
+		</div>
+		
+		<div id="sociais"> 
+		
+			<table style="text-align: right; width: 175px;" border="0"
+			cellpadding="0" cellspacing="0"> 
+			<tbody>
+			<tr>
+			<td style="text-align: left;" valign="undefined"><a href="LINK_DO_FACEBOOK" target="_blank"><img
+			style="radius-border:5px; border: 0px solid ;  width: 45px; height: 45px;" alt=""
+			src="http://2.bp.blogspot.com/-6Ko0JW36rfg/UY6Qw7o9H9I/AAAAAAAAMig/27xyBY_SlwM/s1600/Espacobl
+			og.com_Facebook.png" title="Facebook" /> </a> </td>
+			<td style="text-align: left;" valign="undefined"><a
+			href="LINK_DO_TWITTER" target="_blank"><img
+			style="border: 0px solid ; width: 45px; height: 45px;" alt=""
+			src="http://4.bp.blogspot.com/-S7whXlGt4QQ/UY6Q5r-lxYI/AAAAAAAAMio/ud3HZa37g1Y/s1600/Espacoblo
+			g.com_Twitter.png" title="Twitter" /></a></td>
+			<td style="text-align: left;" valign="undefined">
+			<a href="LINK_DO_GOOGLE" target="_blank"><img
+			style="border: 0px solid ; width: 45px; height: 45px;" alt=""
+			src="http://3.bp.blogspot.com/-bHFI6NKg_Z4/UY6RAMWIY-I/AAAAAAAAMiw/njyiQ2nOA6s/s1600/Espacobl
+			og.com_Google.png" title="Google +" /></a></td>
+			<td style="text-align: left;" valign="undefined"><a
+			href="LINK_DO_YOUTUBE" target="_blank"><img
+			style="border: 0px solid ; width: 45px; height: 45px;" alt=""
+			src="http://2.bp.blogspot.com/-9N0lit65A3g/UY6RN2lXPkI/AAAAAAAAMi4/k-pE85Cg4Dg/s1600/Espacoblog.
+			com_YouTube.png" title="YouTube" /></a></td>
+			</tr>
+			</tbody>
+			</table>
+		</div>
+		
+		<div id="principal">		
+			
+			<div id="divCenter">
+
+			<center> <span id="legend"> Vivendo em pleno conhecimento </span> </center>
+				<br>
+				<br>
+				<img id="slide"> 
+			</div>
+					<div id="conteudo-1">
+						<div id="linha"> </div>
+						<div class="box1"> Portifolio </div>
+						<div id="conteiner-1">
+						
+						</div>
+						<div id="container-2">
+							
+							<iframe id="conteiner-video" src="https://www.youtube.com/embed/HmWToipMLfg" frameborder="0" allowfullscreen></iframe>
+								
+						</div>
+						
+						<div id="conteiner-3">
+						
+						<figure> </figure>
+							
+							<figcaption> </figcaption>
+						
+						</div>
+						
+					</div>
+						
+			
+			
+		</div> 	
+		
+					
+					<div id="rodape" >	
+						
+					<background-image id="rodape-img" src="img/08.jpg"/>
+						
+						<div id="rodape-left"> 
+							
+							<div class="box1"> Contatos </div>
+							
+							Tell 21 9545-8554 | 21 9395-9965
+							<br>
+							Contato@Gmail.com
+							<br>
+							End Rua mendes tavares 
+							<br>
+							.................................................................................................
+							<address> Copyright &copy; 2017 - By Cleyton durans </address>	
+	
+						</div>
+						
+						<div id="rodape-right"> 
+							
+							<div class="box1"> Siga-nos </div>
+							<a href="#"> <img src="img/img_fb.jpg" id="img-fb" title="Facebook"> </a>
+							</div>
+					</div>
+	</div>
+	
+	
+</body>
+
+</html>
