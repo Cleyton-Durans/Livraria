@@ -1,0 +1,34 @@
+Joao Pacheco <joao.pacheco@rj.senac.br>
+13:24 (Há 2 horas)
+
+para mim 
+Boa tarde pessoal!
+
+Segue abaixo o script para calcular o total da compra, tendo por base o formulário existente nas páginas dos livros (em cada página deveremos ter um formulário direcionando os dados para este script). Veja o código:
+
+<script>
+     // Cria a função de cálculo do total da compra
+            function calculaTotal(){
+                        // Criação das variáveis que irão controlar o script
+var qtdComprar, total, precoLivro;
+                        // Atribui a qtdComprar, a quantidade de livros que o usuário deseja comprar
+qtdComprar = document.calcula.qtd.value;
+                        // Faz a conversão da string para um número inteiro
+qtdComprar = parseInt(qtdComprar);
+                        // Atribui o preço do livro à variável precoLivro
+precoLivro = 100.00;
+                        // Cálculo do total que será comprado
+total = qtdComprar * precoLivro;
+                        // Define 2 casas decimais para o valor armazenado na variável total
+total =  total.toFixed(2);
+
+                        // Atribui ao campo totalCompra o valor armazenado na variável total já formatado
+document.calcula.totalCompra.value = "R$ " + total;
+}
+</script>
+
+Na estrutura do formulário, teremos o botão que irá direcionar os dados do formulário para a função de cálculo do total vendido. Segue o código:
+
+<button type="button" onclick="calculaTotal()">Calcular total</button>
+
+Bom trabalho e sucesso a todos.

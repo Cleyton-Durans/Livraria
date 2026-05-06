@@ -1,0 +1,50 @@
+*{padding:0;margin:0;}
+
+h5{
+	margin: 20px 3px 3px 3px;
+	color: #566573    ;
+	font-size: 1.3em;
+	font-family: font: "Trebuchet MS", Arial, Verdana;
+	text-shadow: 0px 0px 1px black;
+}
+
+.center2{
+	margin-left:10px;
+	margin-top:5px;
+	float: left;
+	font: "Trebuchet MS", Arial, Verdana;
+	border: 1px solid #CCC;
+	border-bottom: none;
+	border-right: none;
+	Border-radius: 10px 0px 0px 0px;
+}
+
+.infor-produto{font:20px "Trebuchet MS", Arial, Verdana;}
+
+.titulo{font:25px "Trebuchet MS", Arial, Verdana;padding:5px 5px 15px 5px;}
+
+.descricao{
+	margin:2px;
+	font-size:16px;
+	float: left;  
+	text-align: justify;}
+
+.descricao-pro{
+	font-size: 20px;
+	padding: 10px;
+	margin:	5px;
+	float: left; 
+	background: RGB(204, 209, 209); 
+	border-radius: 5px; 
+	text-align: justify;}
+
+#form{margin:	5px;}
+
+input, textarea, button {
+	font-family: sans-serif;
+	margin:	2px;
+	font-size: 1.em;
+	text-align:	justify;
+	display:	block;
+	border-radius:	5px;
+}

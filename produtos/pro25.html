@@ -1,0 +1,148 @@
+<!DOCTYPE!>
+
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title> Pagina 1 </title>
+		<link rel="shortcut icon" type="./img/icone/ic.png" href="./img/icone/ic.png"/>
+		<link rel="stylesheet" type="text/css" href="../css/estilos.css">
+		<link rel="stylesheet" type="text/css" href="../css/estilopaginas.css">
+		<link rel="stylesheet" type="text/css" href="../css/estiloproduto.css">
+		<script language="JavaScript" type = "text/javascript">
+				// Cria a função de cálculo do total da compra
+				function calculaTotal(){
+				// Criação das variáveis que irão controlar o script
+			var qtdComprar, total, precoLivro;
+				// Atribui a qtdComprar, a quantidade de livros que o usuário deseja comprar
+			qtdComprar = document.calcula.qtd.value;
+				// Faz a conversão da string para um número inteiro
+			qtdComprar = parseInt(qtdComprar);
+				// Atribui o preço do livro à variável precoLivro
+			precoLivro = 123.00;
+				// Cálculo do total que será comprado
+			total = qtdComprar * precoLivro;
+				// Define 2 casas decimais para o valor armazenado na variável total
+			total =  total.toFixed(2);
+				// Atribui ao campo totalCompra o valor armazenado na variável total já formatado
+			document.calcula.totalCompra.value = "R$ " + total;
+			} 
+		</script>
+	</head>
+
+<body> 
+	<div id="geral">
+		<div id="cabecalho">
+			<nav id="menu">
+			<ul>
+				<li><a href="../index.html" class="link"> Home </a></li>	
+				<li><a href="" class="link"> Categorias </a> 
+					<ul>
+					<li> <a href="../pag1.html" class="link"> Bíblias </a> </li>
+					<li> <a href="../pag2.html" class="link"> Bíblias Da Criança </a> </li>
+					<li> <a href="../pag3.html" class="link"> Livros Teologicos </a> </li>
+					<li> <a href="../pag4.html" class="link"> Livros </a> </li>
+					<li> <a href="../pag5.html" class="link"> Especiais </a> </li>
+					</ul>
+				</li>	
+				<li><a href="../formulario.html" class="link"> Sobre nos </a> </li>	
+				<li><a href="" class="link"> Cadastro </a> </li>
+			</ul>
+			</nav>
+			 
+			 <div id="banner"> 
+			 <a href="index.html"> 
+			 <img src="../img/icone/banner2.png" id="banner" title="Book" width="500px" height="135px"/> </a>
+			 </div>
+		</div>
+		
+		<div id="sociais"> 
+		
+			<table style="text-align: right; width: 175px;" border="0"
+			cellpadding="0" cellspacing="0"> 
+			<tbody>
+			<tr>
+			<td style="text-align: left;" valign="undefined"><a href="LINK_DO_FACEBOOK" target="_blank"><img
+			style="radius-border:5px; border: 0px solid ; width: 45px; height: 45px;" alt=""
+			src="http://2.bp.blogspot.com/-6Ko0JW36rfg/UY6Qw7o9H9I/AAAAAAAAMig/27xyBY_SlwM/s1600/Espacobl
+			og.com_Facebook.png" title="Facebook" /> </a> </td>
+			<td style="text-align: left;" valign="undefined"><a
+			href="LINK_DO_TWITTER" target="_blank"><img
+			style="border: 0px solid ; width: 45px; height: 45px;" alt=""
+			src="http://4.bp.blogspot.com/-S7whXlGt4QQ/UY6Q5r-lxYI/AAAAAAAAMio/ud3HZa37g1Y/s1600/Espacoblo
+			g.com_Twitter.png" title="Twitter" /></a></td>
+			<td style="text-align: left;" valign="undefined">
+			<a href="LINK_DO_GOOGLE" target="_blank"><img
+			style="border: 0px solid ; width: 45px; height: 45px;" alt=""
+			src="http://3.bp.blogspot.com/-bHFI6NKg_Z4/UY6RAMWIY-I/AAAAAAAAMiw/njyiQ2nOA6s/s1600/Espacobl
+			og.com_Google.png" title="Google +" /></a></td>
+			<td style="text-align: left;" valign="undefined"><a
+			href="LINK_DO_YOUTUBE" target="_blank"><img
+			style="border: 0px solid ; width: 45px; height: 45px;" alt=""
+			src="http://2.bp.blogspot.com/-9N0lit65A3g/UY6RN2lXPkI/AAAAAAAAMi4/k-pE85Cg4Dg/s1600/Espacoblog.
+			com_YouTube.png" title="YouTube" /></a></td>
+			</tr>
+			</tbody>
+			</table>
+		</div>
+		
+		<div id="principal">
+			
+			<div id="divCenter">
+				<div class="center">
+					<ul>
+						<li class="miniatura">
+							<a href="#"> <img src="../icone-book/23.png" width="200px" height="220px"/> </a>
+						</li>
+					</ul>
+					<div class="center2">
+						<div class="infor-produto" >
+							<div class="titulo"> Coleção As Obras de Armínio </div>
+							<form id="form" name="calcula" action="teste" method="post" style margin-top="10px">
+							Quantidade<input type="text" id="qtd" onchange="calculaTotal()"/>
+							Total<button type="button" onclick="calculaTotal()">Calcular total</button>
+							<input type="text" id="totalCompra" />
+							<h5> PREÇO 123,00 </h5>
+							</form>
+						</div>
+					</div>
+					<div class="descricao-pro">
+					Descrição:	<div class="descricao">
+									Livre Arbítrio x Predestinação, Graça Irresistível x Vontade Permissiva... Para todos os que se interessam pela teologia, não é segredo que o mundo protestante/evangélico se divide em arminianos e calvinistas. A bem da verdade, o esquema de doutrina teológica conhecido durante os últimos dois séculos como Arminianismo não recebeu essa denominação pelo fato de Armínio ter sido o seu autor, mas porque ele coletou e incorporou, em um único sistema, as observações dispersas e frequentemente incidentais dos patriarcas cristãos e dos primeiros clérigos protestantes e também explicou e defendeu este esquema de forma mais plena e definitiva do que qualquer outro autor anterior. 
+									A igreja evangélica brasileira em sua grande maioria, se identifica com a visão arminiana, porém, por mais paradoxal que seja, até a presente data, não possuía traduzida para o português toda a extensão do pensamento deste importante teólogo reformado. Isto levava a sui generis situação onde muitos evangélicos brasileiros, inclusive pastores, se reconheçam como arminianos sem, de fato, terem lido uma linha sequer de seus escritos acerca da Predestinação, Providência Divina, o livre-arbítrio, a Graça de Deus, A divindade do filho de Deus e a justificação do homem, entre diversos outros assuntos. 
+									Esta obra vem preencher esta importante lacuna de nossa literatura e, por que não dizer, na teologia da igreja brasileira. 
+								</div>
+					</div>
+				</div>
+	
+			</div>				
+					<div id="rodape" >	
+						
+					<background-image id="rodape-img" src="../img/08.jpg"/>
+						
+						<div id="rodape-left"> 
+							
+							<div class="box1"> Contatos </div>
+							
+							Tell 21 9545-8554 | 21 9395-9965
+							<br>
+							Contato@Gmail.com
+							<br>
+							End Rua mendes tavares 
+							<br>
+							.................................................................................................
+							<address> Copyright &copy; 2017 - By Cleyton durans </address>	
+	
+						</div>
+						
+						<div id="rodape-right"> 
+							
+							<div class="box1"> Siga-nos </div>
+							<a href="#"> <img src="../img/img_fb.jpg" id="img-fb" title="Facebook"> </a>
+						</div>
+						
+					</div>
+	</div>
+	
+</body>
+
+</html>

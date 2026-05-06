@@ -1,0 +1,68 @@
+/*  PAGINA 1 */
+
+.font_letra{
+	font-weight:bolder;
+	font-size: 2em;
+	color: #0A0202;
+	font-family:'Montserrat',sans-serif;
+	margin:20px 0px 20px 15px;
+	text-shadow:0px 0px 2px black;
+	border-bottom:4px solid #17202A;
+}
+
+.center{
+	display:table;
+	Background: #F8F9F9;
+	height:0 auto;
+	width:1000px;
+	border-radius:0px 0px 20px 20px;
+	border: 2px solid #CCC;
+	
+}
+
+.center ul, ol{list-style-type:none;}
+
+.center ul li h3{
+	height: 20px;
+	overflow:hidden;
+}
+.center ul li {
+	float: left;
+	width: 211px;
+	padding:13px;
+	margin: 5px;
+	border: 1px solid #CCC;
+	border-radius:10px;
+	background: #E7E7E7;
+}
+
+.center ul li img{margin:10px 0; border: 1px solid #CCC; padding:4px; border-radius: 3px;}
+
+.center ul lu h1 a:hover, h2 a:hover, h3 a:hover{
+	text-decoration:none;	
+	color: HSL (0, 91%, 0%);
+}
+
+.center ul li:hover{
+	background: #FFFFFF;
+}
+
+.center ul li ol li{
+	margin: 0;
+	padding: 2px;
+	float: left;
+	color:#069;
+	font: 15px "Trebuchet MS", Arial, Verdana;
+	border:none;
+	height:35px;
+	overflow:hidden;
+	
+}
+
+.center ul li ol li small{
+	color: #333;
+	Font-size: 13px;
+}
+.center ul li h1 a, h2 a, h3 a{font: 16px Vendana, Geneva, sans-serif; color: #0F0F0F;}
+
+.center ul li h1, h2, h3{font: 16px Vendana, Geneva, sans-serif; color: #999;}

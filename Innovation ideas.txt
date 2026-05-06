@@ -1,0 +1,79 @@
+1. Preparação do Ambiente
+Antes de mexeres nos ficheiros, precisas de criar o "motor" do projeto.
+
+Cria uma pasta para o projeto e entra nela pelo terminal.
+
+Cria um ambiente virtual: python -m venv venv
+
+Ativa o ambiente: venv\Scripts\activate (Windows) ou source venv/bin/activate (Mac/Linux).
+
+Instala o Django: pip install django
+
+Inicia o projeto: django-admin startproject setup . (o ponto no final é importante).
+
+Cria a App da Livraria: python manage.py startapp core
+
+2. Organização dos Ficheiros (Onde colocar o quê?)
+O Django não lê as pastas soltas como o Chrome. Tens de seguir esta estrutura:
+
+Pastas css, js, img e icone-book: Move todas para dentro de uma nova pasta chamada static/ dentro da tua app core.
+
+Ficheiros .html (index, pag1, formulario): Move todos para dentro de uma pasta chamada templates/ dentro da app core.
+
+3. Configuração do settings.py
+Abre o ficheiro settings.py dentro da pasta setup e faz duas alterações:
+
+Em INSTALLED_APPS, adiciona 'core',.
+
+No final do ficheiro, verifica se tens as configurações de Static Files:
+
+Python
+STATIC_URL = 'static/'
+import os
+STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]
+4. Criando a Lógica (Views e URLs)
+Agora vais dizer ao Django para mostrar as tuas páginas.
+
+No ficheiro core/views.py:
+
+Python
+from django.shortcuts import render
+
+def index(request):
+    return render(request, 'index.html')
+
+def produtos(request):
+    return render(request, 'pag1.html') # ou o nome que preferires
+Cria o ficheiro core/urls.py:
+
+Python
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('', views.index, name='index'),
+    path('produtos/', views.views.produtos, name='produtos'),
+]
+(Não te esqueças de incluir as urls da app no setup/urls.py principal).
+
+5. Ajustando o HTML (O toque final)
+No topo de cada ficheiro .html, precisas de avisar o Django para carregar os ficheiros estáticos.
+Adiciona isto na primeira linha de todos os HTMLs:
+{% load static %}
+
+Substitui os links de CSS e Imagens:
+
+Antes: <link rel="stylesheet" href="css/style.css">
+
+Depois: <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+Imagens: <img src="{% static 'img/logo.png' %}">
+
+Por que fazer isto?
+Ao passares para Django, agora podes:
+
+Criar um Banco de Dados: Em vez de teres pag1.html, pag2.html, crias um Modelo "Livro" e o Django gera as páginas automaticamente para 10 ou 10.000 livros.
+
+Formulário Real: O teu formulario.html agora pode salvar os dados (clientes, pedidos) diretamente numa base de dados SQL.
+
+Login: Podes criar uma área restrita para clientes em poucos minutos.

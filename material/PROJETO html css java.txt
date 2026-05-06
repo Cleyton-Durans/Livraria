@@ -1,0 +1,52 @@
+****** Desenvolvimento de um programa ******
+
+
+Tema do projeto: Livraria
+Atividade individual
+
+Atividades:
+
+1) Desenvolvimento do website e base do sistema de vendas online:
+- Desenvolva um layout claro e de fácil navegação utilizando HTML/CSS e JavaScript;
+
+- Deverá apresentar na barra de navegação as categorias literárias (mínimo de 5 categorias), lançamentos e link para a página de contato através de formulário;
+
+- Cada página de categoria deve apresentar no mínimo 5 títulos e ao clicar na imagem da capa, o usuário deverá ser levado à uma página contendo a sinopse da obra e detalhes gerais como autor, nº de páginas, editora, valor, etc;
+
+- O site deverá registrar através de um cookie o nome do usuário para que toda vez que o usuário visite o site seja exibida uma saudação.
+
+Ex.: Seja bem vindo João! Bom dia!
+
+
+2) Formulários:
+- Crie um formulário para contato dos usuários do site com a empresa (fale conosco);
+
+- Crie um formulário para o cadastro dos usuários do site;
+
+- Validação dos campos do formulário de contato para que o mesmo não seja enviado contendo campos em branco.
+
+
+3) Criação do banco de dados:
+- Crie um banco de dados com o nome LIVRARIA, contendo 1 entidade denominada CLIENTES, cujos atributos serão a mesma relação de campos do formulário de cadastro;
+
+
+4) Desenvolvimento do sistema de cálculo de vendas:
+- Crie em cada página um formulário onde o usuário será capaz de digitar a quantidade de exemplares que deseja adquirir e ao clicar no botão calcular, retornar em um outro campo (desativado) do formulário o total da compra;
+
+
+
+
+
+****** Calendário do projeto ******
+
+05/07/2017 - Entrega do layout da página index e do modelo das páginas internas; (2,0 pt)
+
+07/07/2017 - Apresentação do sistema de navegação principal e links para as obras literárias apresentadas no site; (2,0 pt)
+
+10/07/2017 - Apresentação das páginas das obras e seus conteúdos e o banco de dados do projeto; (2,0 pt)
+
+12/07/2017 - Apresentação dos scripts do cookie para saudação do usuário e dos formulários de cadastro e contato validados; (2,0 pt)
+
+14/07/2017 - Apresentação do sistema de cálculo base para as vendas efetuadas através do site. (2,0 pt)
+
+02/08/2017 - Apresentação do projeto

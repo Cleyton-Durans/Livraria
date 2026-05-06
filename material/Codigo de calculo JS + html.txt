@@ -1,0 +1,56 @@
+<!Doctype html>
+<html lang="pt-br">
+
+<head>
+<title>Livraria</title>
+<meta charset="UTF-8"/>
+
+<link rel="stylesheet" type="text/css" href="css/estilo.css">
+
+<script language ="javascript" type = "text/javascript" src = "js/script.js"> 
+</script>
+<script>
+     // Cria a função de cálculo do total da compra
+            
+function calculaTotal(){
+                      
+  // Criação das variáveis que irão controlar o script
+var qtdComprar, total, precoLivro;
+                       
+ // Atribui a qtdComprar, a quantidade de livros que o usuário deseja comprar
+qtdComprar = document.calcula.qtd.value;
+                       
+ // Faz a conversão da string para um número inteiro
+qtdComprar = parseInt(qtdComprar);
+                       
+ // Atribui o preço do livro à variável precoLivro
+precoLivro = 100.00;
+                       
+ // Cálculo do total que será comprado
+total = qtdComprar * precoLivro;
+                       
+ // Define 2 casas decimais para o valor armazenado na variável total
+total =  total.toFixed(2);
+
+                       
+ // Atribui ao campo totalCompra o valor armazenado na variável total já formata do
+ document.calcula.totalCompra.value = "R$ " + total;
+} 
+
+</script>
+
+</head>
+
+
+
+<body>
+
+<form name="calcula" action="teste" method="post">
+	
+Quantidade<input type="text" id="qtd" onchange="calculaTotal()">
+	 
+<button type="button" onclick="calculaTotal()">Calcular total</button>
+	
+Total<input type="text" id="totalCompra" >
+	 
+</form>

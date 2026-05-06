@@ -1,0 +1,73 @@
+﻿Joao Pacheco <joao.pacheco@rj.senac.br>
+12 de jul (Há 2 dias)
+
+para mim 
+Boa tarde pessoal!
+
+Abaixo envio os códigos para o cookie para receber o nome do usuário:
+
+
+<script language="javascript">
+
+// inicializa as variáveis de controle do cookie
+Value = "";
+Start = document.cookie.indexOf("");
+End = document.cookie.indexOf("end");
+Char = document.cookie.substring(Start,End);
+
+// Cria o objeto Date
+Now = new Date();
+
+/* Se a variável Char estiver vazia, significa que é o primeiro acesso do usuário e solicita a digitação do nome.
+Caso contrário, associa a variável Char o valor do cookie resgatado na linha 14. */
+if(Char==""){
+Value = prompt("Digite seu nome:","");
+}else{
+Value = Char;
+}
+
+// Enquanto a variável Value não for inicializada, solicita o nome do usuário
+while(Value==null||Value==""){
+Value = prompt("Digite seu nome:","");
+}
+
+// Determina o prazo de validade do cookie
+Now.setTime(Now.getTime()+(365*24*60*60*1000));
+
+// Define o fuso que será respeitado no controle do prazo do cookie
+document.cookie = ""+Value+"end "+Now+";expires="+Now.toGMTString();+"";
+
+// Exibe na tela a saudação ao usuário
+document.write("Bem Vindo ao site "+Value+"!");
+</script>
+
+Como esse não trabalha com função, pode e deve ser colocado no local onde a saudação ao usuário deverá ser exibida.
+
+Abaixo segue o script para validação básica de formulários para que os campos obrigatórios não sejam enviados em branco.
+
+<script language="JavaScript">
+function validaForm() {
+if (document.form1.nome.value.length <=1) {
+alert("O campo nome não pode ficar em branco - Digite seu nome.");
+form1.nome.focus();
+return false;
+}
+if (document.form1.email.value.length <=1) {
+alert("O campo e-mail não pode ficar em branco - Digite seu e-mail.");
+form1.email.focus();
+return false;
+}
+if (document.form1.fone.value.length <=1) {
+alert("O campo fone não pode ficar em branco - Digite seu telefone.");
+form1.fone.focus();
+return false;
+}
+return false;
+}
+</script>
+
+Como este trabalha com função, deverá ser incluso no HEAD do documento onde o formulário for criado e incluam na tag FORM o atributo abaixo para que ao enviar o formulário, os dados sejam remetidos à função:
+
+ onSubmit="return validaForm(this);"​
+
+Boa aula a todos!
